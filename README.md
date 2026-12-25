@@ -79,9 +79,9 @@ The app uses a unique **Machine ID** license system. To activate your copy or ge
   جرّب البرنامج بالكامل مجاناً لمدة يوم كامل! كل اللي عليك تحمّله، تنسخ **Machine ID**، وتبعتهولي على Discord (`keroanubis`) وهفعّلك النسخة التجريبية فوراً.
   *(Try the full app free for 24 hours! Just install it, copy your **Machine ID**, and DM `keroanubis` on Discord to get your trial key.)*
 
-- **Monthly | شهري:** `150 EGP` / `$5`
-- **Yearly | سنوي:** `900 EGP` / `$25` *(Save 50% / وفر 50%)*
-- **Lifetime | مدى الحياة:** `1,800 EGP` / `$50`
+- **Monthly | شهري:** `150 EGP` *(Egypt)* / `$7` *(International)*
+- **Yearly | سنوي:** `900 EGP` *(Egypt)* / `$49` *(International)* — *Save 40%+ / وفر أكثر من 40%*
+- **Lifetime | مدى الحياة:** `1,800 EGP` *(Egypt)* / `$99` *(International)*
 
 *Payment via **wallet** / **InstaPay** (Egypt). out of egypt contact **`keroanubis`** on Discord.*
 
