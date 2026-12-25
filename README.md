@@ -73,3 +73,15 @@ The app uses a unique **Machine ID** license system. To activate your copy or ge
 
 ## ⚙️ System Requirements | متطلبات التشغيل
 - **OS:** Windows 10 / Windows 11 (64-bit)
+
+### 💰 Pricing & Free Trial | الأسعار والتجربة المجانية (Early Access)
+- **🎁 Free Trial | يوم تجريبي مجاني (24 ساعة):**
+  جرّب البرنامج بالكامل مجاناً لمدة يوم كامل! كل اللي عليك تحمّله، تنسخ **Machine ID**، وتبعتهولي على Discord (`keroanubis`) وهفعّلك النسخة التجريبية فوراً.
+  *(Try the full app free for 24 hours! Just install it, copy your **Machine ID**, and DM `keroanubis` on Discord to get your trial key.)*
+
+- **Monthly | شهري:** `150 EGP` / `$5`
+- **Yearly | سنوي:** `900 EGP` / `$25` *(Save 50% / وفر 50%)*
+- **Lifetime | مدى الحياة:** `1,800 EGP` / `$50`
+
+*Payment via **wallet** / **InstaPay** (Egypt). out of egypt contact **`keroanubis`** on Discord.*
+
